@@ -1,0 +1,9 @@
+El servidor Express procesa correctamente la petición POST en la ruta '/registro'.
+{
+  "status": "success",
+  "message": "Datos recibidos correctamente",
+  "data": {
+    "nombre": "Maria",
+    "mensaje": "Hola comunidad"
+  }
+}
